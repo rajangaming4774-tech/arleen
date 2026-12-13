@@ -269,6 +269,7 @@ ${body}
   <div class="container footer-bottom">
     <span>© <span data-year>${YEAR}</span> ${SITE.legalName}. All rights reserved.</span>
     <span>Builders · Interior Decorators · Sports Flooring — Chennai</span>
+    <span>Website by <a href="https://www.iamrajanhere.in/" target="_blank" rel="noopener">Rajan M</a></span>
   </div>
 </footer>
 <div class="float-actions">

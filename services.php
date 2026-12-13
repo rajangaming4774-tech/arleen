@@ -246,6 +246,7 @@
   <div class="container footer-bottom">
     <span>© <span data-year>2026</span> Arleen Builders India Pvt. Ltd. All rights reserved.</span>
     <span>Builders · Interior Decorators · Sports Flooring — Chennai</span>
+    <span>Website by <a href="https://www.iamrajanhere.in/" target="_blank" rel="noopener">Rajan M</a></span>
   </div>
 </footer>
 <div class="float-actions">
